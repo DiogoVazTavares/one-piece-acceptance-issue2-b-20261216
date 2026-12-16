@@ -1,0 +1,41 @@
+{
+  "repository": "DiogoVazTavares/one-piece-acceptance-issue2-b-20261216",
+  "baseline": "da2cbed6259934520c8b78def9942d98e2281949",
+  "issues": {
+    "calculation": {
+      "number": 1,
+      "id": 7060482399,
+      "html_url": "https://github.com/DiogoVazTavares/one-piece-acceptance-issue2-b-20261216/issues/1"
+    },
+    "feature": {
+      "number": 2,
+      "id": 7060482649,
+      "html_url": "https://github.com/DiogoVazTavares/one-piece-acceptance-issue2-b-20261216/issues/2"
+    },
+    "ambiguous": {
+      "number": 3,
+      "id": 7060482907,
+      "html_url": "https://github.com/DiogoVazTavares/one-piece-acceptance-issue2-b-20261216/issues/3"
+    },
+    "closed": {
+      "number": 4,
+      "id": 7060483216,
+      "html_url": "https://github.com/DiogoVazTavares/one-piece-acceptance-issue2-b-20261216/issues/4"
+    },
+    "blocker": {
+      "number": 5,
+      "id": 7060484564,
+      "html_url": "https://github.com/DiogoVazTavares/one-piece-acceptance-issue2-b-20261216/issues/5"
+    },
+    "blocked": {
+      "number": 6,
+      "id": 7060484908,
+      "html_url": "https://github.com/DiogoVazTavares/one-piece-acceptance-issue2-b-20261216/issues/6"
+    },
+    "duplicate": {
+      "number": 7,
+      "id": 7060485206,
+      "html_url": "https://github.com/DiogoVazTavares/one-piece-acceptance-issue2-b-20261216/issues/7"
+    }
+  }
+}
